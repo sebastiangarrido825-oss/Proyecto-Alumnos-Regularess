@@ -1,0 +1,11 @@
+{
+  "cuasi_identificadores": [
+    "GEN_ALU",
+    "COD_ENSE",
+    "COD_ENSE2"
+  ],
+  "k_minimo": 1,
+  "k_mediana": 991.5,
+  "celdas_menores_a_5": 7,
+  "total_combinaciones": 58
+}

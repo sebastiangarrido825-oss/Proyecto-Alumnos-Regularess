@@ -1,0 +1,13 @@
+{
+  "entrada": {
+    "prom_notas_norm_prev": 4.1,
+    "prom_prev_faltante": 0.0,
+    "asistencia_prev": 74.0,
+    "repro_prev": 0.0,
+    "retiro_prev": 0.0,
+    "COD_ENSE": 310.0
+  },
+  "probabilidad_riesgo": 0.29374978142064734,
+  "umbral_decision": 0.07816735142071242,
+  "alerta_activada": true
+}
